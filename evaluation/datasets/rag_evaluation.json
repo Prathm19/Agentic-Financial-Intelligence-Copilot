@@ -1,0 +1,37 @@
+[
+    {
+      "id": "RAG001",
+      "question": "What were the major risks discussed by TCS?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_pages": []
+    },
+    {
+      "id": "RAG002",
+      "question": "What were TCS's major technology and AI initiatives?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_pages": []
+    },
+    {
+      "id": "RAG003",
+      "question": "Explain TCS's business strategy and priorities.",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_pages": []
+    },
+    {
+      "id": "RAG004",
+      "question": "What does TCS discuss about cybersecurity?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_pages": []
+    },
+    {
+      "id": "RAG005",
+      "question": "What are the major business risks and opportunities for TCS?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_pages": []
+    }
+  ]

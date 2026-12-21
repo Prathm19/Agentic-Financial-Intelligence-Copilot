@@ -1,0 +1,42 @@
+[
+    {
+      "id": "SQL001",
+      "question": "What was TCS revenue in FY2024-25?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_metric": "revenue_from_operations",
+      "expected_value": 255324.0
+    },
+    {
+      "id": "SQL002",
+      "question": "What was TCS profit for FY2024-25?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_metric": "profit_for_the_year",
+      "expected_value": 48797.0
+    },
+    {
+      "id": "SQL003",
+      "question": "What were TCS total assets in FY2024-25?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_metric": "total_assets",
+      "expected_value": 159629.0
+    },
+    {
+      "id": "SQL004",
+      "question": "What was TCS total equity in FY2024-25?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_metric": "total_equity",
+      "expected_value": 95771.0
+    },
+    {
+      "id": "SQL005",
+      "question": "What was TCS operating cash flow in FY2024-25?",
+      "ticker": "TCS",
+      "financial_year": "FY2024-25",
+      "expected_metric": "net_cash_from_operating_activities",
+      "expected_value": 48908.0
+    }
+  ]

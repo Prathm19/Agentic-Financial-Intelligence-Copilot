@@ -1,0 +1,33 @@
+# Git
+.git/
+.gitignore
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environment and secrets
+.env
+.env.*
+
+# Local data and backups
+data/
+backups/
+logs/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Tests and evaluation
+tests/
+evaluation/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
